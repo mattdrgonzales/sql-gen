@@ -165,6 +165,13 @@ export default function SQLGen() {
     setMessages([]);
     setError("");
   };
+  const endSession = () => {
+    setTables([]);
+    setMessages([]);
+    setQuery("");
+    setError("");
+    setManualTableName("");
+  };
 
   return (
     <div
@@ -227,6 +234,33 @@ export default function SQLGen() {
             gap: 10,
           }}
         >
+          {(tables.length > 0 || messages.length > 0) && (
+            <button
+              onClick={endSession}
+              style={{
+                background: "none",
+                border: "1px solid #3a1a1a",
+                color: "#c06060",
+                padding: "5px 12px",
+                borderRadius: 6,
+                fontSize: 11,
+                fontFamily: "inherit",
+                cursor: "pointer",
+                letterSpacing: "0.04em",
+                transition: "border-color 0.2s, color 0.2s",
+              }}
+              onMouseEnter={(e) => {
+                (e.target as HTMLElement).style.borderColor = "#5a2a2a";
+                (e.target as HTMLElement).style.color = "#e07070";
+              }}
+              onMouseLeave={(e) => {
+                (e.target as HTMLElement).style.borderColor = "#3a1a1a";
+                (e.target as HTMLElement).style.color = "#c06060";
+              }}
+            >
+              END SESSION
+            </button>
+          )}
           <span style={{ fontSize: 11, color: "#6b6b8a" }}>DIALECT</span>
           <select
             value={dialect}
