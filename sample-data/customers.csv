@@ -1,0 +1,11 @@
+customer_id,name,email,signup_date,plan,region
+1,Alice Chen,alice@example.com,2025-08-12,pro,west
+2,Bob Martinez,bob@example.com,2025-09-03,free,east
+3,Carol Wu,carol@example.com,2025-07-21,enterprise,west
+4,Dave Singh,dave@example.com,2025-10-15,pro,central
+5,Eva Johnson,eva@example.com,2025-11-01,free,east
+6,Frank Lee,frank@example.com,2025-06-30,pro,west
+7,Grace Kim,grace@example.com,2025-12-05,enterprise,central
+8,Hank Brown,hank@example.com,2026-01-10,free,east
+9,Iris Patel,iris@example.com,2026-01-22,pro,west
+10,Jake Wilson,jake@example.com,2026-02-14,free,central
